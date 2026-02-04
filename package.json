@@ -1,0 +1,18 @@
+{
+  "name": "agent-gasless-demo",
+  "version": "1.0.0",
+  "description": "Demo: Gasless transactions and trustless escrow for Solana AI agents",
+  "type": "module",
+  "scripts": {
+    "macgas:devnet": "node examples/macgas-send-sol.js devnet",
+    "macgas:mainnet": "node examples/macgas-send-sol.js mainnet",
+    "kamiyo:create-agent": "node examples/kamiyo-create-agent.js",
+    "kamiyo:escrow": "node examples/kamiyo-escrow.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "@coral-xyz/anchor": "^0.30.1"
+  },
+  "keywords": ["solana", "gasless", "escrow", "ai-agents", "macgas", "kamiyo"],
+  "license": "MIT"
+}
